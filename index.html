@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <div
+    style="position:absolute; display: flex; backdrop-filter: blur(10px); background-color: rgba(0, 0, 0, 0.125); color: #fff; justify-content: space-between; gap: 32px; border-radius: 10px;">
+        <p
+          style="margin-left: 350px; font-weight: 700; background-color: grey; padding: 4px 10px; border-radius: 10px;">
+            Webos
+        </p>
+        <p id="timeElement"
+          style="margin-right: 16px; padding: 4px 12px; border-radius: 16px;">
+            6/21/2023 3:41 PM
+        </p>
+  </div>
+  <body>
+    <script>
+        function updatetime() {
+        var realtime = new Date().toLocaleString();
+        var showtime = document.querySelector("#timeElement")
+        showtime.innerHTML = realtime
+        }
+
+        setInterval(updatetime, 1000)
+        
+    </script>
+  </body>
+</html>
